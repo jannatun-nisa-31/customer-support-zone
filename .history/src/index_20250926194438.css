@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.effect{
+    @apply cursor-pointer transition-all duration-100 ease-in-out hover:ml-1;
+}
+
+.effect2{
+    @apply cursor-pointer active:scale-97 hover:text-purple-300 transition-all duration-100 ease-in-out;
+}
